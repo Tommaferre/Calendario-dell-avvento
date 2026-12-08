@@ -164,7 +164,7 @@
       "reminder": "Buongiorno! 🧤 Oggi c’è qualcosa di caldo nella casella. Copriti bene!",
       "content": { "paragraphs": [
         "Se oggi fuori fa freddo, ricordati che il caldo non viene solo dai cappotti.",
-        "Viene anche da un fidanzato pirla, che ti pensa, cerca di farti ridere e in ogni momento sai che ti sostiene sempre, qualunque cosa tu faccia.",
+        "Viene anche da un fidanzato pirla, che ti pensa, cerca di farti ridere e in ogni momento sai che ti sostiene, qualunque cosa tu faccia.",
         "Ecco: questo è il mio 'guanto' in più, da infilare nella tasca per le evenienze, quando fa particolarmente freddo. Tienilo per i momenti in cui serve."
       ] }
     },
@@ -242,7 +242,7 @@
       "title": "Buono: passeggiata con le luci",
       "preview": "Una serata a naso in su, tra le luminarie.",
       "illustration": "assets/advent/day-13.svg",
-      "reminder": "Buongiorno! 🏮 Oggi nella casella c’è un buono da usare quando verrà buio presto.",
+      "reminder": "Buongiorno! 🏮 Oggi nella casella c’è...",
       "content": {
         "title": "Buono per una passeggiata sotto le luci",
         "description": "Una passeggiata serale tra luminarie e vetrine, con sciarpa, le nostre mani guantate che si stringono, prendendosi tutto il tempo che serve. Fermata obbligatoria per qualcosa da bere, vedi tu se un drink oppure una cioccolata. 😉",
@@ -410,38 +410,40 @@
         "title": "Buono Jolly: oggi decidi tu",
         "description": "Una giornata intera o una serata in cui decidi tutto tu: cosa fare (😉), dove andare, cosa mangiare e quando tornare a casa.",
         "redeem": "Usalo quando vuoi, anche all’ultimo momento, e poi premi «Segna come usato».",
-        "validity": "Un solo utilizzo (forse, vediamo che cosa scegli), valido tutto l’anno nuovo."
+        "validity": "Un solo utilizzo (forse), valido tutto l’anno nuovo."
+      }
+    },
+        {
+      "day": 23, "date": "2026-12-23", "type": "photo",
+      "title": "Un ricordo per te!",
+      "preview": "Tutti addobbati, come un albero di Natale 😆",
+      "illustration": "assets/advent/day-23.svg",
+      "reminder": "Buongiorno! 💌 Oggi è arrivata una foto ricordo!",
+      "content": {
+        "image": "assets/photos/day-23.jpeg",
+        "alt": "E' già passato quasi un mese!",
+        "caption": "Un ricordo da Cracovia: un freddo boia, ma che sguardi innamorati che abbiamo! E' già passato quasi un mese, ma il ricordo è ancora nitido e bellissimo. Non vedo l'ora di rivivere momenti così insieme a te, magari prossima volta un pochino più caldi sarebbe gradito! 😆"
       }
     },
     {
-      "day": 23, "date": "2026-12-23", "type": "letter",
+      "day": 24, "date": "2026-12-24", "type": "letter",
       "title": "Quasi arrivati",
-      "preview": "Una lettera sulla soglia del Natale.",
-      "illustration": "assets/advent/day-23.svg",
+      "preview": "Ancora una notte, poi si apre l’ultima casella",
+      "illustration": "assets/advent/day-24.svg",
       "reminder": "Buongiorno! 🦌 Il Natale è quasi qui!",
       "content": {
         "greeting": "Cara Giulia,",
         "paragraphs": [
-          "mancano pochissimi giorni a Natale e si sente tutto attorno a te che c'è qualcosa di frizzante e magico. C’è quella attesa buona, che somiglia a un’emozione trattenuta.",
-          "In queste settimane ho pensato a come raccontarti quanto è importante per me averti vicina, durante quest'anno soprattutto, abbiamo affrontato numerosi cambiamenti e responsabilità. Averti accanto è stato di grande conforto.",
-          "Se c’è un desiderio che ho per questo Natale, è semplice: avere tempo con te, ricavarne il più possibile per passarlo insieme. Tutto il resto non mi serve, ho già tutto quello che desidero al mio fianco 🧡."
+          "Oggi per te sarà il giorno dell’attesa, quello in cui tutto è pronto e la pazienza sta per essere ricompensata.",
+          "In queste settimane ho pensato a come raccontarti quanto è importante per me averti vicina, lo è stato specialmente durante quest'anno dove abbiamo affrontato numerosi cambiamenti e responsabilità.",
+          "Averti accanto è stato di grande conforto.",
+          "Se c’è un desiderio che ho per questo Natale, è semplice: avere tempo con te, ricavarne il più possibile per passarlo insieme.",
+          "Tutto il resto non mi serve, ho già tutto quello che desidero al mio fianco.",
+          "Domani è il giorno che probabilmente aspetti più di tutto l'intero anno, dormi bene che sarà un gran giorno. Buona Vigilia amore! ❤️"
         ],
         "closing": "A domani, e a dopodomani, e a tutti i giorni che verranno,",
         "signature": "Il cappello 🎩"
       }
-    },
-    {
-      "day": 24, "date": "2026-12-24", "type": "message",
-      "title": "La notte prima",
-      "preview": "Ancora una notte, poi si apre l’ultima casella.",
-      "illustration": "assets/advent/day-24.svg",
-      "reminder": "Buongiorno! 🌟 Buona Vigilia!",
-      "content": { "paragraphs": [
-        "Oggi per te sarà il giorno dell’attesa, quello in cui tutto è pronto e la pazienza sta per essere ricompensata.",
-        "Stasera, prima di dormire, prova a spegnere tutte le luci della stanza, tranne una piccolina, calda, e pensa a una cosa bella di quest’anno, a un momento che ti ha fatto sorridere, una cosa che ti ha reso felice.",
-        "Durante il prossimo anno, vorrei tu ripensassi a quel momento, quando ne avrai bisogno, ti aiuterà a superare ogni difficoltà.",
-        "Domani è il giorno che probabilmente aspetti più di tutto l'intero anno, dormi bene che sarà un gran giorno. Buona Vigilia amore!"
-      ] }
     },
     {
       "day": 25, "date": "2026-12-25", "type": "letter",
@@ -452,18 +454,19 @@
       "content": {
         "greeting": "Buongiorno amore, buon Natale! 🎄✨",
         "paragraphs": [
-          "eccoci arrivati in fondo a questo calendario.",
+          "Eccoci arrivati in fondo a questo calendario.",
           "Venticinque caselle, venticinque piccoli modi per dirti che sono estremamente felice di passare un altro natale in tua compagnia.",
-          "Non so scrivere tutto quello che sento, quella forte con le letterine della coppia sei tu, ma ci provo lo stesso. Grazie per tutte le cose che fai per me, per come mi fai sentire, e per come il tempo scorre più in fretta quando sei con me.",
+          "Non so scrivere tutto quello che sento, quella forte con le letterine della coppia sei tu, ma ci provo lo stesso.",
+          "Grazie per tutte le cose che fai per me, per come mi fai sentire, e per come il tempo scorre più in fretta quando sei con me.",
           "Il mio augurio per questo Natale è che tu possa sentirti sempre al sicuro, amata e libera di essere esattamente come sei.",
           "Io ci sono, oggi, domani e nei giorni che verranno, pure se farai delle puzzette.",
-          "Di seguito troverai il regalo che ho pensato per te, quest'anno nulla di strettamente materiale (anche perchè proprio 0 idee), ma qualcosa che mi sono accorto non essere sempre all'altezza nella nostra relazione."
+          "Di seguito troverai una parte del regalo che ho pensato per te ❤️"
         ],
         "closing": "Buon Natale amore, con tutto il cuore,",
         "signature": "Il cappello 🎩",
         "gift": {
           "title": "Il regalo che non si scarta",
-          "description": "Ventiquattro appuntamenti, due al mese, per tutto il prossimo anno: ogni mese ne scegli uno tu e uno io, e li viviamo insieme, dovremo impegnarci a non ripeterci mai, servirà fantasia e impegno, ma faremo un sacco di cose quest'anno!"
+          "description": "Dodici appuntamenti, uno al mese, per tutto il prossimo anno: ogni mese scegliamo insieme un appuntamento, dovremo impegnarci a non ripeterci mai, servirà molta fantasia, ma faremo un sacco di cose!"
         }
       }
     }
