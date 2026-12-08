@@ -13,7 +13,7 @@ describe('contenuti reali', () => {
     expect(content.days).toHaveLength(25);
     expect(new Set(content.days.map((d) => d.type))).toEqual(new Set(['message', 'letter', 'photo', 'voucher', 'quiz', 'game']));
     content.days.forEach((d, i) => expect(d.date).toBe(`${app.year}-12-${String(i + 1).padStart(2, '0')}`));
-    expect(content.days[23].type).toBe('message');
+    expect(content.days[23].type).toBe('photo');
     expect(content.days[24].type).toBe('letter');
   });
   it('contiene almeno quiz, memory e indovinello', () => {
